@@ -1,12 +1,7 @@
-n = int(input())
-arr = list(map(int, input().split()))
-s= int(input())
-eseh=False
-for i in arr:
-    if(s==i):
-        eseh=True
-        break 
-if(eseh):
-    print("YES")
-else:
-    print("NO")
+def find(a, k ):
+    arr = []
+    for i in a:
+        if(i%2==0 and i>k):
+            arr.append(i)
+    return arr
+print(find([8,3,6,2,8],4))
